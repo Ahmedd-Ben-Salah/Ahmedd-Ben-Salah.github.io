@@ -667,6 +667,23 @@ document.addEventListener('DOMContentLoaded', () => {
 
     const PROJECTS = [
       {
+        id: 'skyforge', repo: 'DRONATHON3.0', kicker: 'Computer Vision \u00b7 Autonomous Systems', title: 'SKYFORGE: An Autonomous Rescue Drone',
+        desc: 'A fully autonomous coastal search-and-rescue drone that won 1st place at Dronathon 3.0. It explores the shore, detects mines and casualties, triages them by thermal signature and drops medical kits \u2014 with no human input. I owned perception and simulation.',
+        cardTags: ['YOLO11', 'ROS 2', 'Gazebo'],
+        meta: '1st Place \u00b7 Dronathon 3.0, IEEE AESS/RAS ENSIT \u00b7 Team of 3',
+        metrics: [{ v: '1st / all teams', k: 'Dronathon 3.0, Nov 2026' }, { v: '0 \u00b7 0', k: 'Collisions \u00b7 danger-zone entries' }, { v: '0.96 m', k: 'Worst kit drop error' }],
+        problem: 'A drone flying a disaster coastline has to find people among mines and debris, decide who needs help first, and get home on the battery it has left \u2014 with no operator and no reliable radio link.',
+        approach: [
+          'Trained and exported two <b>YOLO11</b> detectors: one for mines, weapons and debris, one for casualties by posture, casualties adrift in water, and hostile units.',
+          'Generated the training imagery synthetically to match the drone\u2019s own camera geometry and tilt, then fine-tuned on frames captured from the simulated gimbal.',
+          'Wrote the evaluation harness from scratch \u2014 a <b>per-class confidence sweep</b> from 0.05 to 0.95 with custom IoU matching \u2014 and picked each detector\u2019s threshold off its own precision/recall curve instead of a library default.',
+          'Built the <b>Gazebo Harmonic</b> coastal world from a parametric generator, imported the VTOL airframe from CAD, and added wind, visibility haze, an operator HUD with a live tactical map, and an automatic post-mission report.'
+        ],
+        impact: ['<b>1st place</b> at Dronathon 3.0 (IEEE AESS/RAS ENSIT, Tunis, November 2026).', 'Across ten seeded missions the system logged <b>zero collisions and zero danger-zone entries</b>, served <b>4.8 of 5</b> reachable casualties, and landed every kit within <b>0.96 m</b>.'],
+        tags: ['Python', 'YOLO11', 'ONNX', 'ROS 2 Jazzy', 'Gazebo Harmonic', 'Computer Vision', 'Synthetic Data'],
+        links: [{ label: 'View on GitHub', href: GH + '/DRONATHON3.0', primary: true }, { label: 'Demo video', href: 'https://www.youtube.com/watch?v=5pZ2y8-tONc' }]
+      },
+      {
         id: 'fgsm', repo: 'fgsm-mnist', kicker: 'AI Security · Adversarial ML', title: 'Breaking a Neural Network with Invisible Noise',
         desc: 'An implementation of the Fast Gradient Sign Method, built from the Goodfellow paper. It drops a 97.5%-accurate image classifier to 6.5% using a perturbation you cannot see, and measures exactly where the model breaks.',
         cardTags: ['Python', 'TensorFlow', 'Adversarial ML'],
