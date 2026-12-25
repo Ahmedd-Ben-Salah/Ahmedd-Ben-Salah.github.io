@@ -773,14 +773,14 @@ document.addEventListener('DOMContentLoaded', () => {
         desc: 'Autonomous racing robot that took 3rd place nationally. Real-time PID steering on a Teensy microcontroller with Pixy2 vision for track detection, and a SolidWorks-engineered chassis — recovered from a board failure 60 minutes before race day.',
         cardTags: ['C++', 'Teensy', 'PID Control'],
         meta: 'Software & Hardware Lead · IEEE INSAT RAS · 3rd / 16 teams',
-        metrics: [{ v: '3rd / 16', k: 'National ranking' }, { v: 'Youngest', k: 'Team in the field' }, { v: '5 cm', k: 'Stop precision' }],
+        metrics: [{ v: '3rd / 16', k: 'EMEA, Algeria and Tunisia' }, { v: 'Youngest', k: 'Team in the field' }, { v: '5 cm', k: 'Stop precision' }],
         problem: 'Design and race an autonomous car that tracks a line at high speed — and stays reliable under brutal competition pressure.',
         approach: [
           'Owned <b>real-time PID steering</b> software on a Teensy microcontroller, with a <b>Pixy2</b> vision camera for track detection.',
           'Designed and refined the <b>chassis in SolidWorks</b> for structural precision.',
           'When the main board <b>short-circuited 60 minutes before the race</b>, flashed firmware onto borrowed hardware with zero calibration time.'
         ],
-        impact: ['<b>3rd place out of 16 teams</b> nationally — as the youngest team in the field.', 'The robot navigated the full track and stopped <b>exactly 5 cm</b> from the target cube on the second lap.'],
+        impact: ['<b>3rd place out of 16 teams</b> from Algeria and Tunisia, as the youngest team in the field.', 'The robot navigated the full track and stopped <b>exactly 5 cm</b> from the target cube on the second lap.'],
         tags: ['C++', 'Teensy', 'PID Control', 'SolidWorks', 'Pixy2', 'Embedded'],
         links: [{ label: 'View on GitHub', href: GH + '/Nxp-Cup-2026', primary: true }]
       },
